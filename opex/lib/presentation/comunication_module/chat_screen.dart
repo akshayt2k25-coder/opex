@@ -2422,8 +2422,7 @@ class _ChatScreenState extends State<ChatScreen>
                                           roomid: roomId,
                                           grpmember: grpmember,
                                           ontap: () {
-                                            print(
-                                                "coooppppyyy ${messageList[index].fromuserid} ${widget.loginUserId}");
+                                          
                                             if (messageList[index].fromuserid !=
                                                 widget.loginUserId) {
                                               print("coooppppyyy false enterd");

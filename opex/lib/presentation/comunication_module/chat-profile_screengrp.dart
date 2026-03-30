@@ -8,18 +8,17 @@ import 'package:cluster/core/utils/platform_check.dart';
 import 'package:cluster/presentation/authentication/authentication.dart';
 import 'package:cluster/presentation/comunication_module/add_group_member.dart';
 import 'package:cluster/presentation/comunication_module/bloc/attachment_bloc.dart';
-import 'package:cluster/presentation/comunication_module/bloc/communication_bloc.dart';
+
 import 'package:cluster/presentation/comunication_module/chat_screen/media_list.dart';
 import 'package:cluster/presentation/comunication_module/communication_homescreen.dart';
 import 'package:cluster/presentation/comunication_module/dummy_design_forTesting/dummy_user_list_model.dart';
 import 'package:cluster/presentation/comunication_module/group_bloc/bloc/group_bloc.dart';
 import 'package:cluster/presentation/comunication_module/models/communicationuser_model.dart';
 import 'package:cluster/presentation/dashboard_screen/profile/profile_svg.dart';
-import 'package:cluster/presentation/task_operation/create/single_row.dart';
-import 'package:cluster/presentation/task_operation/lottieLoader.dart';
+
 import 'package:cluster/presentation/task_operation/task_svg.dart';
 import 'package:colorize_text_avatar/colorize_text_avatar.dart';
-import 'package:flutter/cupertino.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -34,7 +33,7 @@ import 'package:xid/xid.dart';
 // import 'package:flutter_easyloading/flutter_easyloading.dart';
 import '../../common_widgets/gradient_button.dart';
 import '../../core/color_palatte.dart';
-import '../dashboard_screen/home_screen/home_svg.dart';
+
 import 'core/image_selection_func.dart';
 
 class ChatProfileScreen2 extends StatefulWidget {

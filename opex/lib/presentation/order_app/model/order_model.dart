@@ -45,9 +45,26 @@ class ListOrdersModel extends Equatable {
   @JsonKey(name: 'is_delete', defaultValue: false)
   final bool? isDelete;
 
-
-  const ListOrdersModel({this.orderCreated,this.employeeCode,this.legalEntityCode, this.fname,this.orderMeta,this.deliveryAddressId,this.status,this.orderCode,this.lineItems, this.orderLines,this.orderId,this.createdAt, this.paymentStatus, this.userId, this.paymentMethod, this.orderType, this.totalAmount, this.email, this.created,
-    
+  const ListOrdersModel({
+    this.orderCreated,
+    this.employeeCode,
+    this.legalEntityCode,
+    this.fname,
+    this.orderMeta,
+    this.deliveryAddressId,
+    this.status,
+    this.orderCode,
+    this.lineItems,
+    this.orderLines,
+    this.orderId,
+    this.createdAt,
+    this.paymentStatus,
+    this.userId,
+    this.paymentMethod,
+    this.orderType,
+    this.totalAmount,
+    this.email,
+    this.created,
     this.id,
     this.isActive,
     this.isDelete,
@@ -78,9 +95,14 @@ class OrderLines extends Equatable {
   final OrderLinesMeta? orderLinesMeta;
   final double? amount;
 
-
-  const OrderLines({this.paymentStatus,this.inventoryId, this.variantId, this.totalQty, this.amount,this.orderLinesMeta,this.status,
-    
+  const OrderLines({
+    this.paymentStatus,
+    this.inventoryId,
+    this.variantId,
+    this.totalQty,
+    this.amount,
+    this.orderLinesMeta,
+    this.status,
     this.id,
   });
 
@@ -101,9 +123,7 @@ class OrderMeta extends Equatable {
   @JsonKey(name: 'customer_data')
   final CustomerData? customerData;
 
-
-  const OrderMeta({this.paymentId, this.customerData
-  });
+  const OrderMeta({this.paymentId, this.customerData});
 
   @override
   List<Object> get props => [];
@@ -113,8 +133,6 @@ class OrderMeta extends Equatable {
 
   Map<String, dynamic> toJson() => _$OrderMetaToJson(this);
 }
-
-
 
 @JsonSerializable()
 class CustomerData extends Equatable {
@@ -133,9 +151,16 @@ class CustomerData extends Equatable {
   final OrderLinesMeta? orderLinesMeta;
   final double? amount;
 
-
-  const CustomerData({this.paymentStatus, this.email, this.fname, this.lname, this.mobile,this.variantId, this.totalQty, this.amount,this.orderLinesMeta,
-    
+  const CustomerData({
+    this.paymentStatus,
+    this.email,
+    this.fname,
+    this.lname,
+    this.mobile,
+    this.variantId,
+    this.totalQty,
+    this.amount,
+    this.orderLinesMeta,
     this.id,
   });
 
@@ -148,7 +173,6 @@ class CustomerData extends Equatable {
   Map<String, dynamic> toJson() => _$CustomerDataToJson(this);
 }
 
-
 @JsonSerializable()
 class OrderLinesMeta extends Equatable {
   final String? image;
@@ -160,11 +184,14 @@ class OrderLinesMeta extends Equatable {
   @JsonKey(name: 'delivery_data')
   final DeliveryData? deliveryData;
   final double? amount;
-  
 
-
-  const OrderLinesMeta({this.deliveryData,this.varianCode, this.image, this.image1, this.variantName, this.amount,
-    
+  const OrderLinesMeta({
+    this.deliveryData,
+    this.varianCode,
+    this.image,
+    this.image1,
+    this.variantName,
+    this.amount,
   });
 
   @override
@@ -175,6 +202,7 @@ class OrderLinesMeta extends Equatable {
 
   Map<String, dynamic> toJson() => _$OrderLinesMetaToJson(this);
 }
+
 @JsonSerializable()
 class CreatePickingModel extends Equatable {
   final String? inventory;
@@ -189,8 +217,13 @@ class CreatePickingModel extends Equatable {
 
   @JsonKey(name: 'line_items')
   final List<LineItems>? lineItems;
-  const CreatePickingModel({this.inventory, this.totalAmount, this.orderCode, this.orderStatus,this.createdBy,this.lineItems
-  });
+  const CreatePickingModel(
+      {this.inventory,
+      this.totalAmount,
+      this.orderCode,
+      this.orderStatus,
+      this.createdBy,
+      this.lineItems});
 
   @override
   List<Object> get props => [];
@@ -200,6 +233,7 @@ class CreatePickingModel extends Equatable {
 
   Map<String, dynamic> toJson() => _$CreatePickingModelToJson(this);
 }
+
 @JsonSerializable()
 class DeliveryData extends Equatable {
   final int? id;
@@ -220,9 +254,18 @@ class DeliveryData extends Equatable {
   final String? createdBy;
   @JsonKey(name: 'line_items')
   final LineItems? lineItems;
-  const DeliveryData({this.id, this.code, this.name, this.notes, this.deliveryData, this.deliveryDay, this.inventory, this.orderCode, this.orderStatus,this.createdBy,this.lineItems
-    
-  });
+  const DeliveryData(
+      {this.id,
+      this.code,
+      this.name,
+      this.notes,
+      this.deliveryData,
+      this.deliveryDay,
+      this.inventory,
+      this.orderCode,
+      this.orderStatus,
+      this.createdBy,
+      this.lineItems});
 
   @override
   List<Object> get props => [];
@@ -232,6 +275,7 @@ class DeliveryData extends Equatable {
 
   Map<String, dynamic> toJson() => _$DeliveryDataToJson(this);
 }
+
 @JsonSerializable()
 class LineItems extends Equatable {
   final String? status;
@@ -248,10 +292,15 @@ class LineItems extends Equatable {
   @JsonKey(name: 'delivery_address')
   final String? deliveryAddress;
 
-
-  const LineItems({this.id, this.paymentStatus,this.amount, this.variantCode,this.totalQuantity, this.status,this.deliveryAddress,this.deliverySlot
-    
-  });
+  const LineItems(
+      {this.id,
+      this.paymentStatus,
+      this.amount,
+      this.variantCode,
+      this.totalQuantity,
+      this.status,
+      this.deliveryAddress,
+      this.deliverySlot});
 
   @override
   List<Object> get props => [];
